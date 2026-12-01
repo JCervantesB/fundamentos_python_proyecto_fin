@@ -10,7 +10,7 @@ requires-python = ">=3.14"
 dependencies = []
 
 [project.scripts]
-pendientes = "pendientes.main:main"
+pendientes = "pendientes:main"
 
 [dependency-groups]
 dev = [
